@@ -19,8 +19,8 @@ I'm currently working through the beginning of the AWS Academy curriculum. Topic
 
 | Lab | Topic | Status |
 |------|-------|--------|
-| Coming Soon | AWS Academy Labs | 🚧 In Progress |
-
+| Lab 1 | IAM Policies | 🚧 In Progress |
+| Lab 2 | Amazon S3 Storage & Security | 🚧 In Progress |
 ## Technologies
 
 As this repository grows, it will include work with AWS services such as:
@@ -31,6 +31,23 @@ As this repository grows, it will include work with AWS services such as:
 - Amazon VPC
 - Amazon RDS
 - AWS Lambda
+- Amazon EFS
+- Amazon CloudFront
+- Elastic Load Balancing (ELB)
+- Auto Scaling
+
+## Repository Structure
+
+Each lab contains its own documentation, including:
+
+- Business scenario
+- Objectives
+- AWS services used
+- Architecture overview
+- Implementation summary
+- Security considerations
+- Key takeaways
+- Screenshots and diagrams (when applicable)
 
 ## About
 
