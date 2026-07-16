@@ -83,11 +83,11 @@ To make the website accessible over the internet, I:
 
 ### Uploading Website Files
 
-![Upload](screenshots/Upload.png)
+![Upload](screenshot/Upload.png)
 
 ### Bucket Policy
 
-![Bucket Policy](screenshots/Bucket%20Policy.png)
+![Bucket Policy](screenshot/Bucket%20Policy.png)
 
 ---
 
@@ -99,7 +99,7 @@ After making changes to the `index.html` file and uploading it again, Amazon S3 
 
 This demonstrated how Versioning protects against accidental overwrites and allows previous object versions to be recovered if needed.
 
-![Versioning](screenshots/Version.png)
+![Versioning](screenshot/Version.png)
 
 ---
 
@@ -120,7 +120,7 @@ Configured two independent Lifecycle Rules to automate storage management for pr
 
 These rules demonstrate how Amazon S3 automatically reduces storage costs by transitioning older object versions to a lower-cost storage class before permanently removing them.
 
-![Lifecycle Policy](screenshots/Lifecycle%20Policy.png)
+![Lifecycle Policy](screenshot/Lifecycle%20Policy.png)
 
 ---
 
@@ -134,7 +134,7 @@ Existing objects were intentionally excluded from replication. After updating th
 
 Deleting the newest object version from the source bucket demonstrated that the replicated version remained available in the destination bucket.
 
-![Cross-Region Replication](screenshots/Replication.png)
+![Cross-Region Replication](screenshot/Replication.png)
 
 ---
 
